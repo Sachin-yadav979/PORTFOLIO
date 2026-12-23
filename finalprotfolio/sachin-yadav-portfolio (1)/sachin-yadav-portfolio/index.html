@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sachin Yadav — CSE Student & Developer</title>
+<meta name="description" content="Portfolio of Sachin Yadav, B.E. Computer Science Engineering student, full-stack developer and content creator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#home">Sachin<span>Yadav</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#social">Social</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch dark and light mode">☀️ Light</button>
+  <a class="btn small" href="assets/Sachin_Yadav_Resume.pdf" download>Download Resume</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text reveal">
+    <div class="celestial" aria-hidden="true"><span class="sun">☀️</span><span class="moon">🌙</span></div>
+    <p class="tag">👋 Hello, I am</p>
+    <h1>Sachin Yadav</h1>
+    <h2>I am a <span id="typed">CSE Student</span><span class="cursor">|</span></h2>
+    <p class="intro">4th-year B.E. Computer Science Engineering student at Gnanamani College of Technology, Namakkal. I build web apps with Spring Boot and React, explore AI and computer vision, and create fun Hindi cartoon videos for YouTube and Instagram.</p>
+    <div class="hero-buttons">
+      <a class="btn" href="#projects">See My Projects</a>
+      <a class="btn ghost" href="#contact">Contact Me</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/Sachin-yadav979" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/sachin-yadav-322698309/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/sachin_yaddv/" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:seemasachin979@gmail.com">Email</a>
+    </div>
+    <div class="stats">
+      <div><strong>8.7</strong><small>CGPA</small></div>
+      <div><strong>4th</strong><small>Year, B.E. CSE</small></div>
+      <div><strong>2+</strong><small>Major Projects</small></div>
+      <div><strong>12</strong><small>Cartoon Actions</small></div>
+    </div>
+  </div>
+
+  <div class="stage-wrap reveal">
+    <div class="stage" id="stage" aria-label="3D cartoon character doing 12 actions one by one like a video">
+      <img id="stageImg" src="assets/actions/01-waving.jpg" alt="Cartoon character waving">
+      <div class="stage-label"><span id="stageCount">1 / 12</span><strong id="stageName">Waving</strong></div>
+      <div class="stage-bar"><span id="stageProgress"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="about">
+  <h2 class="title">About <span>Me</span></h2>
+  <div class="card wide">
+    <p>Motivated Computer Science Engineering undergraduate with hands-on experience in software engineering, electronic data processing (EDP), and manufacturing systems. I build scalable web applications with <strong>Spring Boot</strong> and <strong>React</strong>, and I have exposure to CNC programming and computerized production planning at Banaras Locomotive Works.</p>
+    <p>I love applying modern programming and data-driven methods to solve real problems — and in my free time, I create animated Hindi comedy videos with my own 3D cartoon character for my Indian YouTube and Instagram audience. Dream. Code. Create.</p>
+  </div>
+</section>
+
+<section class="section reveal" id="skills">
+  <h2 class="title">My <span>Skills</span></h2>
+  <div class="grid">
+    <div class="card"><h3>💻 Programming</h3><div class="chips"><span>Java</span><span>Python</span><span>C</span><span>JavaScript</span></div></div>
+    <div class="card"><h3>🌐 Web Development</h3><div class="chips"><span>Spring Boot</span><span>React</span><span>Flask</span><span>HTML5</span><span>CSS3</span><span>Node.js</span><span>Tailwind CSS</span></div></div>
+    <div class="card"><h3>🗄️ Databases & Tools</h3><div class="chips"><span>MySQL</span><span>MongoDB</span><span>Git</span><span>GitHub</span><span>Postman</span><span>VS Code</span></div></div>
+    <div class="card"><h3>🧠 Core & AI</h3><div class="chips"><span>DSA</span><span>OOPs</span><span>DBMS</span><span>Computer Vision</span><span>YOLOv8</span><span>OpenCV</span></div></div>
+  </div>
+</section>
+
+<section class="section reveal" id="projects">
+  <h2 class="title">My <span>Projects</span></h2>
+  <div class="grid two">
+    <article class="card project">
+      <div class="project-icon">🖨️</div>
+      <h3>Smart Xerox & Print Management System</h3>
+      <p>End-to-end web system where university students submit digital print requests, manage document queues, and track live order progress. Real-time notifications and messaging between students and print operators using WebSocket, secure document uploads, role-based access, and structured MySQL schemas.</p>
+      <div class="chips"><span>Spring Boot</span><span>React</span><span>WebSocket</span><span>MySQL</span></div>
+      <a class="btn small" href="https://github.com/Sachin-yadav979" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article class="card project">
+      <div class="project-icon">👁️</div>
+      <h3>Real-Time AI Object Detection System</h3>
+      <p>Real-time computer vision application using YOLOv8 to recognize multiple object classes from live webcam feeds and images, with a modular Flask backend for image preprocessing and real-time bounding-box inference.</p>
+      <div class="chips"><span>Python</span><span>YOLOv8</span><span>Flask</span><span>OpenCV</span></div>
+      <a class="btn small" href="https://github.com/Sachin-yadav979" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section class="section reveal" id="journey">
+  <h2 class="title">My <span>Journey</span></h2>
+  <div class="grid two">
+    <div class="card">
+      <h3>🎓 Education</h3>
+      <ul class="timeline">
+        <li><strong>Gnanamani College of Technology</strong>, Namakkal, Tamil Nadu<br>B.E. in Computer Science & Engineering, 2023–2027 · CGPA 8.7</li>
+        <li><strong>City Convent School</strong>, Lucknow, Uttar Pradesh<br>Class XII (ISC), 2022–2023 · 81%</li>
+        <li><strong>City Convent School</strong>, Lucknow, Uttar Pradesh<br>Class X (ICSE), 2020–2021 · 78%</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🏭 Internship</h3>
+      <p><strong>Trainee Intern — EDP, CNC Programming & Production Planning</strong><br>Banaras Locomotive Works (BLW), Varanasi · Jul 2026 – Aug 2026</p>
+      <p>Industrial training in Electronic Data Processing, CNC machining fundamentals, and computerized shop-floor planning — production job batches, raw material requisition data, machine scheduling, quality assurance, and industrial safety.</p>
+      <div class="chips"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Tailwind CSS</span></div>
+    </div>
+    <div class="card">
+      <h3>🏆 Certifications</h3>
+      <ul class="timeline">
+        <li><strong>NPTEL — Cloud Computing</strong><br>Consolidated score: 78%</li>
+        <li><strong>AI Agents Intensive</strong> (Google & Kaggle)<br>Practical training on agentic AI workflows</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🎬 Content Creator</h3>
+      <p>I create animated Hindi comedy videos with my own 3D cartoon character for my Indian YouTube channel and Instagram. Coding, creativity, and comedy — all in one place.</p>
+      <a class="btn small" href="https://www.instagram.com/sachin_yaddv/" target="_blank" rel="noopener">Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="social">
+  <h2 class="title">Follow <span>Me</span></h2>
+  <div class="grid social-grid">
+    <a class="card social-card yt" href="https://www.youtube.com/@stiky_man1" target="_blank" rel="noopener"><div class="social-icon">▶️</div><h3>YouTube</h3><p>@stiky_man1</p><span class="social-btn">Subscribe</span></a>
+    <a class="card social-card ig" href="https://www.instagram.com/sachin_yaddv/" target="_blank" rel="noopener"><div class="social-icon">📸</div><h3>Instagram</h3><p>@sachin_yaddv</p><span class="social-btn">Follow</span></a>
+    <a class="card social-card fb" href="https://www.facebook.com/profile.php?id=100024765443789" target="_blank" rel="noopener"><div class="social-icon">👍</div><h3>Facebook</h3><p>Sachin Yadav</p><span class="social-btn">Add Friend</span></a>
+    <a class="card social-card li" href="https://www.linkedin.com/in/sachin-yadav-322698309/" target="_blank" rel="noopener"><div class="social-icon">💼</div><h3>LinkedIn</h3><p>Sachin Yadav</p><span class="social-btn">Connect</span></a>
+  </div>
+</section>
+
+<section class="section reveal" id="contact">
+  <h2 class="title">Contact <span>Me</span></h2>
+  <div class="card wide center">
+    <p>Have a project, internship, or collaboration in mind? Let's talk!</p>
+    <div class="hero-buttons center-buttons">
+      <a class="btn" href="mailto:seemasachin979@gmail.com">seemasachin979@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/sachin-yadav-322698309/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Sachin-yadav979" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Sachin Yadav · Dream. Code. Create.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
